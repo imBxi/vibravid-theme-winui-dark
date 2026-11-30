@@ -1,0 +1,10 @@
+{
+  "api": 1,
+  "id": "winui-dark",
+  "name": "WinUI Dark",
+  "version": "1.0.0",
+  "author": "imBxi",
+  "description": "Windows 11 Fluent look, dark: flat surfaces, Segoe UI Variable, 4px controls, #60CDFF accent.",
+  "css": "theme.css",
+  "preview": "preview.jpg"
+}
