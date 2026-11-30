@@ -485,3 +485,16 @@ body.cn {
 	box-shadow: 0 12px 28px rgba(0,0,0,.5);
 }
 
+
+/* ── Rounded corners under transform ──────────────────────────────────────
+ * Both hover zooms end up transforming an element that has rounded corners:
+ * the poster on the grid, and the poster itself on the download reels. A
+ * transformed element does not clip its own children to its radius in
+ * Chromium, so the image and the two overlay layers (scanlines, vignette)
+ * paint square corners over it. Rounding them individually fixes it.
+ */
+.cn-poster img,
+.cn-poster::before,
+.cn-poster::after {
+	border-radius: inherit;
+}
